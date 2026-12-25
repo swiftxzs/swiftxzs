@@ -1,8 +1,7 @@
 <h1 align="center">Hi, I'm swift</h1>
 
 <p align="center">
-  <strong>Small, fast Windows desktop apps in Rust, structural engineering tools in C#, and Android ROMs that keep old phones useful.</strong><br/>
-  No Electron bloat, zero telemetry, direct OS &amp; hardware integration.
+  <strong>Small, I Love C# and Rust
 </p>
 
 <p align="center">
