@@ -24,9 +24,9 @@
 <table>
   <tr>
     <td colspan="2" valign="top">
-      <a href="https://github.com/swiftxzs/valkyr"><img src="https://raw.githubusercontent.com/swiftxzs/valkyr/main/docs/images/valkyr-showcase.svg?v=2" alt="Valkyr — Pure-Rust Windows Android Gaming Studio"></a>
+      <a href="https://github.com/swiftxzs/valkyr"><img src="https://raw.githubusercontent.com/swiftxzs/valkyr/main/docs/images/valkyr-showcase.svg?v=3" alt="Valkyr — Pure-Rust Windows Android Emulator"></a>
       <h3><a href="https://github.com/swiftxzs/valkyr">Valkyr</a></h3>
-      Pure-Rust Windows Android gaming studio (~2.4 MB MSI, zero ads, zero telemetry) powered by <strong>Google's official Android Emulator</strong> (WHPX + <strong>RTX Vulkan 1.4</strong> up to <strong>240 FPS</strong>) — featuring <strong>Android 12L–16</strong> (Google Play + ARM64 &amp; AOSP), live Portrait/Landscape rotation, <strong>Phone Model Spoofer</strong>, 1-click Gaming Debloat, Multi-Instance, External Hardware Keyboard connector, and interactive <strong>Keymap Studio</strong> (FPS Cursor-Lock, MOBA skill-shots, Runner swipes).
+      Pure-Rust Windows Android emulator (~2.4 MB MSI, built-in auto-updater, zero ads, zero telemetry) powered by <strong>Google's official Android Emulator</strong> (WHPX + <strong>RTX Vulkan 1.4</strong> up to <strong>240 FPS</strong>) — featuring <strong>Android 11–16</strong> (Google Play + ARM64), <strong>1-Click Magisk Root / Unroot</strong>, stall-proof resumable downloads, live Portrait/Landscape rotation, <strong>Phone Model Spoofer</strong>, 1-click Gaming Debloat, Multi-Instance, External Hardware Keyboard connector, and interactive keymapping (FPS Cursor-Lock, MOBA skill-shots, Runner swipes).
       <br/><br/><code>Rust · egui · WHPX · Vulkan</code> &nbsp;·&nbsp; <a href="https://github.com/swiftxzs/valkyr/releases/latest"><strong>Download MSI</strong></a>
     </td>
   </tr>
@@ -64,7 +64,7 @@
 
 | Project | Stack | Focus | Latest |
 | --- | --- | --- | --- |
-| [**Valkyr**](https://github.com/swiftxzs/valkyr) | Rust · egui · WHPX · Vulkan | Pure-Rust Windows Android gaming studio (Android 12L–16, 240 FPS, Phone Spoofer, External KB, MSI) | [Releases](https://github.com/swiftxzs/valkyr/releases/latest) |
+| [**Valkyr**](https://github.com/swiftxzs/valkyr) | Rust · egui · WHPX · Vulkan | Pure-Rust Windows Android emulator (Android 11–16, Magisk root, 240 FPS, Auto-Updater, MSI) | [Releases](https://github.com/swiftxzs/valkyr/releases/latest) |
 | [**csix**](https://github.com/swiftxzs/etabs-sap2000-csibridge-mcp) | C# · .NET 10 | ETABS, SAP2000 &amp; CSiBridge MCP server &amp; CLI | [Releases](https://github.com/swiftxzs/etabs-sap2000-csibridge-mcp/releases/latest) |
 | [**RotMaxxing**](https://github.com/swiftxzs/rotmaxxing) | Rust · egui · TS | Lightweight TikTok &amp; Instagram Windows shell | [Releases](https://github.com/swiftxzs/rotmaxxing/releases/latest) |
 | [**Scorch**](https://github.com/swiftxzs/scorch) | Rust · Win32 HID | VortexSeries IGNIX F7 Extreme mouse configurator | [Releases](https://github.com/swiftxzs/scorch/releases/latest) |
