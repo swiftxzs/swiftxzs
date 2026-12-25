@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-label="swiftxzs blueprint emblem">
+  <defs>
+    <linearGradient id="plate" x2=".8" y2="1">
+      <stop stop-color="#173f57"/><stop offset="1" stop-color="#061626"/>
+    </linearGradient>
+    <linearGradient id="beam" x2="1" y2="1">
+      <stop stop-color="#ebffff"/><stop offset=".52" stop-color="#75ebf4"/><stop offset="1" stop-color="#22a8d2"/>
+    </linearGradient>
+    <pattern id="mesh" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M0 16V0H16" stroke="#559bb8" stroke-opacity=".28" fill="none"/>
+    </pattern>
+  </defs>
+  <rect x="2" y="2" width="156" height="156" rx="37" fill="url(#plate)" stroke="#32617a" stroke-width="2"/>
+  <rect x="9" y="9" width="142" height="142" rx="31" fill="url(#mesh)"/>
+  <!-- Outer blueprint octagon frame -->
+  <path d="M52 28H108L132 52V108L108 132H52L28 108V52Z" fill="none" stroke="#4a8cac" stroke-width="3.5"/>
+  <!-- Stylized geometric S / swift bolt with dark cutout halo -->
+  <path d="M108 46H66L48 64L80 80L112 96L94 114H52" fill="none" stroke="#061626" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M108 46H66L48 64L80 80L112 96L94 114H52" fill="none" stroke="url(#beam)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Endpoint precision nodes -->
+  <g fill="#0c2439" stroke="#adf6ff" stroke-width="4.5">
+    <circle cx="108" cy="46" r="7.5"/>
+    <circle cx="52" cy="114" r="7.5"/>
+  </g>
+  <!-- Center amber core -->
+  <circle cx="80" cy="80" r="12" fill="#ffbd59" stroke="#061626" stroke-width="4.5"/>
+</svg>

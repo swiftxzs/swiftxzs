@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="392" viewBox="0 62 1200 392" role="img" aria-labelledby="title desc">
+  <title id="title">swiftxzs · Native Windows apps, structural engineering MCP tools, and Android kernels</title>
+  <desc id="desc">Schematic illustrations of native Rust Windows and USB HID tools, CSI structural engineering MCP workflows, and Linux 4.19 Android porting.</desc>
+  <style>
+    text {font-family: "Segoe UI", Arial, sans-serif; fill:#f0f8ff}
+    .mono {font: 17px Consolas, monospace; fill:#9ec6d7}
+    .small {font: 13px Consolas, monospace; fill:#9ec6d7}
+    .product {font-size:30px; font-weight:600}
+    .structure {stroke:#86dfef; stroke-width:2; fill:none; stroke-linejoin:round}
+    .fine {stroke:#5697ac; stroke-width:1.4; fill:none}
+    @media (prefers-reduced-motion:no-preference) {
+      #hidwave {animation: pulse 3.2s ease-in-out infinite}
+      #mcplink {animation: glide 3.4s linear infinite}
+      #kstack {animation: scan 5.2s steps(3,end) infinite}
+    }
+    @keyframes pulse {0%,100%{opacity:.4} 50%{opacity:1}}
+    @keyframes glide {0%{transform:translateX(-46px);opacity:0} 15%,85%{opacity:1} 100%{transform:translateX(46px);opacity:0}}
+    @keyframes scan {0%,100%{transform:translateY(0px)} 33%{transform:translateY(34px)} 66%{transform:translateY(68px)}}
+  </style>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M0 24V0H24" stroke="#214157" fill="none"/>
+    </pattern>
+  </defs>
+
+  <rect y="62" width="1200" height="392" rx="18" fill="#091c2c"/>
+  <rect y="96" width="1200" height="265" fill="url(#grid)"/>
+  <path stroke="#335469" d="M0 361H1200M400 90V426M800 90V426"/>
+
+  <g class="mono" style="letter-spacing:2px">
+    <text x="28" y="99" style="fill:#ffbf62">01 / WINDOWS &amp; HID</text>
+    <text x="428" y="99" style="fill:#ffbf62">02 / STRUCTURAL AI</text>
+    <text x="828" y="99" style="fill:#ffbf62">03 / ANDROID KERNEL</text>
+  </g>
+
+  <!-- Panel 1: Native Rust Windows & USB HID -->
+  <g transform="translate(58 148)">
+    <rect x="0" y="10" width="284" height="168" rx="12" fill="#0e273b" stroke="#86dfef" stroke-width="2"/>
+    <path class="fine" d="M0 38H284M0 148H284"/>
+    <circle cx="18" cy="24" r="3.5" fill="#ffbf62"/><circle cx="32" cy="24" r="3.5" fill="#86dfef"/><circle cx="46" cy="24" r="3.5" fill="#5697ac"/>
+    <!-- Left panel: tiny keyboard/mouse schematic -->
+    <rect x="18" y="54" width="116" height="78" rx="8" fill="#13334c" stroke="#5697ac" stroke-width="1.5"/>
+    <path id="hidwave" d="M30 98L48 98L58 76L72 114L86 84L96 98L120 98" fill="none" stroke="#ffbf62" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Right panel: lightweight shell cards -->
+    <rect x="150" y="54" width="116" height="34" rx="6" fill="#13334c" stroke="#86dfef" stroke-width="1.5"/>
+    <text x="162" y="76" class="small">RotMaxxing</text>
+    <rect x="150" y="98" width="54" height="34" rx="6" fill="#13334c" stroke="#ffbf62" stroke-width="1.5"/>
+    <text x="177" y="120" text-anchor="middle" class="small" style="fill:#ffbf62">HID</text>
+    <rect x="212" y="98" width="54" height="34" rx="6" fill="#13334c" stroke="#86dfef" stroke-width="1.5"/>
+    <text x="239" y="120" text-anchor="middle" class="small">GDI</text>
+    <text x="142" y="168" text-anchor="middle" class="small">Zero Electron · Pure Rust</text>
+  </g>
+
+  <!-- Panel 2: Structural MCP (Bridge / Frame + Agent Link) -->
+  <g transform="translate(440 148)">
+    <!-- Mini truss bridge -->
+    <path class="structure" d="M16 144H304M46 144L104 74L160 144L216 74L274 144"/>
+    <path class="fine" d="M46 144V176M160 144V176M274 144V176M104 74H216M104 74V144M216 74V144"/>
+    <!-- Joint circles -->
+    <g fill="#091c2c" stroke="#ffbf62" stroke-width="2.2">
+      <circle cx="104" cy="74" r="5"/><circle cx="216" cy="74" r="5"/>
+      <circle cx="46" cy="144" r="5"/><circle cx="160" cy="144" r="5"/><circle cx="274" cy="144" r="5"/>
+    </g>
+    <!-- Animated MCP query token above deck -->
+    <path class="fine" d="M96 36H224"/>
+    <g id="mcplink">
+      <rect x="148" y="27" width="24" height="18" rx="4" fill="#ffbf62"/>
+    </g>
+    <text x="16" y="40" class="small">MCP</text>
+    <text x="304" y="40" text-anchor="end" class="small" style="fill:#ffbf62">CSI OAPI</text>
+  </g>
+
+  <!-- Panel 3: Android & Linux 4.19 Kernel Stack -->
+  <g transform="translate(866 140)">
+    <!-- Phone silhouette -->
+    <rect x="52" y="6" width="164" height="196" rx="18" fill="#0e273b" stroke="#86dfef" stroke-width="2.2"/>
+    <rect x="116" y="16" width="36" height="4" rx="2" fill="#5697ac"/>
+    <!-- 3 software stack layers inside device -->
+    <rect x="68" y="38" width="132" height="28" rx="6" fill="#13334c" stroke="#5697ac" stroke-width="1.4"/>
+    <text x="134" y="57" text-anchor="middle" class="small">LineageOS 18.1</text>
+    <rect x="68" y="72" width="132" height="28" rx="6" fill="#13334c" stroke="#5697ac" stroke-width="1.4"/>
+    <text x="134" y="91" text-anchor="middle" class="small">Linux 4.19</text>
+    <rect x="68" y="106" width="132" height="28" rx="6" fill="#13334c" stroke="#5697ac" stroke-width="1.4"/>
+    <text x="134" y="125" text-anchor="middle" class="small">MSM8937 / DT</text>
+    <!-- Animated active layer highlight -->
+    <g id="kstack">
+      <rect x="68" y="38" width="132" height="28" rx="6" fill="#ffbf62" fill-opacity=".22" stroke="#ffbf62" stroke-width="2"/>
+    </g>
+    <text x="134" y="168" text-anchor="middle" class="small" style="fill:#ffbf62">ASUS X00I</text>
+    <circle cx="134" cy="188" r="5" fill="none" stroke="#5697ac" stroke-width="1.5"/>
+  </g>
+
+  <g text-anchor="middle">
+    <text x="200" y="401" class="product">Native Windows</text><text x="200" y="430" class="mono">Rust · egui · Win32 HID</text>
+    <text x="600" y="401" class="product">Structural MCP</text><text x="600" y="430" class="mono">C# · .NET 10 · CSI OAPI</text>
+    <text x="1000" y="401" class="product">Android &amp; Kernel</text><text x="1000" y="430" class="mono">LineageOS · Linux 4.19</text>
+  </g>
+</svg>
