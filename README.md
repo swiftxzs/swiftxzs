@@ -1,11 +1,12 @@
 <h1 align="center">Hi, I'm swift</h1>
 
 <p align="center">
-  <strong>I Love C# and Rust
+  <strong>I Love C# and Rust</strong>
 </p>
 
 <p align="center">
   <a href="#featured-projects"><img alt="Rust + Win32" src="https://img.shields.io/badge/Rust-Win32%20%2B%20egui-007d8c" /></a>
+  <a href="https://github.com/swiftxzs/valkyr"><img alt="WHPX + Vulkan" src="https://img.shields.io/badge/WHPX-Vulkan%201.4-10b981" /></a>
   <a href="https://github.com/swiftxzs/etabs-sap2000-csibridge-mcp"><img alt="C# .NET 10" src="https://img.shields.io/badge/C%23-.NET%2010%20MCP-6744b2" /></a>
   <a href="https://github.com/swiftxzs/rotmaxxing"><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-WebView2-1674ca" /></a>
   <a href="https://github.com/swiftxzs/LineageOS_X00I"><img alt="Linux Kernel" src="https://img.shields.io/badge/Android-Linux%204.19-0f766e" /></a>
@@ -21,6 +22,14 @@
 ## Featured projects
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/swiftxzs/valkyr"><img src="https://raw.githubusercontent.com/swiftxzs/valkyr/main/docs/images/valkyr-showcase.svg?v=1" alt="Valkyr — Pure-Rust Windows Android Gaming Emulator"></a>
+      <h3><a href="https://github.com/swiftxzs/valkyr">Valkyr</a></h3>
+      Pure-Rust Windows Android gaming emulator (~4 MB) with <strong>Android 12L–16</strong> (Google Play + ARM64 &amp; AOSP), <strong>RTX Vulkan 1.4</strong> 120 FPS rendering, 1-click Gaming Debloat, interactive 125 Hz multi-touch <strong>Keymap Studio</strong>, and a built-in zero-driver <strong>WHPX SMP VMM</strong>.
+      <br/><br/><code>Rust · egui · WHPX · Vulkan</code> &nbsp;·&nbsp; <a href="https://github.com/swiftxzs/valkyr/releases/latest"><strong>Download</strong></a>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/swiftxzs/etabs-sap2000-csibridge-mcp"><img src="https://raw.githubusercontent.com/swiftxzs/etabs-sap2000-csibridge-mcp/main/docs/images/csix-showcase.svg?v=2" alt="csix — ETABS, SAP2000, and CSiBridge MCP server"></a>
@@ -55,15 +64,16 @@
 
 | Project | Stack | Focus | Latest |
 | --- | --- | --- | --- |
-| [**csix**](https://github.com/swiftxzs/etabs-sap2000-csibridge-mcp) | `C#` · `.NET 10` | ETABS, SAP2000 &amp; CSiBridge MCP server &amp; CLI | [Releases](https://github.com/swiftxzs/etabs-sap2000-csibridge-mcp/releases/latest) |
-| [**RotMaxxing**](https://github.com/swiftxzs/rotmaxxing) | `Rust` · `egui` · `TS` | Lightweight TikTok &amp; Instagram Windows shell | [Releases](https://github.com/swiftxzs/rotmaxxing/releases/latest) |
-| [**Scorch**](https://github.com/swiftxzs/scorch) | `Rust` · `Win32 HID` | VortexSeries IGNIX F7 Extreme mouse configurator | [Releases](https://github.com/swiftxzs/scorch/releases/latest) |
-| [**MADlad**](https://github.com/swiftxzs/MADlad) | `Rust` · `egui` · `HID` | Madlions Hall-effect keyboard configurator (fork of [OpenMAD](https://github.com/axiren/OpenMAD)) | [Releases](https://github.com/swiftxzs/MADlad/releases/latest) |
-| [**LineageOS_X00I**](https://github.com/swiftxzs/LineageOS_X00I) | `Android 11` · `Linux 4.19` | Unofficial LineageOS 18.1 for ASUS ZenFone 4 Max | [Releases](https://github.com/swiftxzs/LineageOS_X00I/releases) |
+| [**Valkyr**](https://github.com/swiftxzs/valkyr) | Rust · egui · WHPX · Vulkan | Pure-Rust Windows Android gaming emulator (Android 12L–16, Play Store + ARM64, Keymap Studio) | [Releases](https://github.com/swiftxzs/valkyr/releases/latest) |
+| [**csix**](https://github.com/swiftxzs/etabs-sap2000-csibridge-mcp) | C# · .NET 10 | ETABS, SAP2000 &amp; CSiBridge MCP server &amp; CLI | [Releases](https://github.com/swiftxzs/etabs-sap2000-csibridge-mcp/releases/latest) |
+| [**RotMaxxing**](https://github.com/swiftxzs/rotmaxxing) | Rust · egui · TS | Lightweight TikTok &amp; Instagram Windows shell | [Releases](https://github.com/swiftxzs/rotmaxxing/releases/latest) |
+| [**Scorch**](https://github.com/swiftxzs/scorch) | Rust · Win32 HID | VortexSeries IGNIX F7 Extreme mouse configurator | [Releases](https://github.com/swiftxzs/scorch/releases/latest) |
+| [**MADlad**](https://github.com/swiftxzs/MADlad) | Rust · egui · HID | Madlions Hall-effect keyboard configurator (fork of [OpenMAD](https://github.com/axiren/OpenMAD)) | [Releases](https://github.com/swiftxzs/MADlad/releases/latest) |
+| [**LineageOS_X00I**](https://github.com/swiftxzs/LineageOS_X00I) | Android 11 · Linux 4.19 | Unofficial LineageOS 18.1 for ASUS ZenFone 4 Max | [Releases](https://github.com/swiftxzs/LineageOS_X00I/releases) |
 
 ## Android for the ASUS ZenFone 4 Max
 
-[**LineageOS_X00I**](https://github.com/swiftxzs/LineageOS_X00I) is an unofficial **LineageOS 18.1 (Android 11)** build for the **ZenFone 4 Max / 4 Max Pro (`X00I` / `MSM8937`)**, running a **Linux 4.19** kernel — complete with [flashable builds](https://github.com/swiftxzs/LineageOS_X00I/releases), installation steps, and public [kernel porting notes](https://github.com/swiftxzs/zenfone4max-4.19-port).
+[**LineageOS_X00I**](https://github.com/swiftxzs/LineageOS_X00I) is an unofficial **LineageOS 18.1 (Android 11)** build for the **ZenFone 4 Max / 4 Max Pro (X00I / MSM8937)**, running a **Linux 4.19** kernel — complete with [flashable builds](https://github.com/swiftxzs/LineageOS_X00I/releases), installation steps, and public [kernel porting notes](https://github.com/swiftxzs/zenfone4max-4.19-port).
 
 ## Get involved
 
