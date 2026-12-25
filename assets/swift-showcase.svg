@@ -1,98 +1,190 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="392" viewBox="0 62 1200 392" role="img" aria-labelledby="title desc">
-  <title id="title">swiftxzs · Native Windows apps, structural engineering MCP tools, and Android kernels</title>
-  <desc id="desc">Schematic illustrations of native Rust Windows and USB HID tools, CSI structural engineering MCP workflows, and Linux 4.19 Android porting.</desc>
-  <style>
-    text {font-family: "Segoe UI", Arial, sans-serif; fill:#f0f8ff}
-    .mono {font: 17px Consolas, monospace; fill:#9ec6d7}
-    .small {font: 13px Consolas, monospace; fill:#9ec6d7}
-    .product {font-size:30px; font-weight:600}
-    .structure {stroke:#86dfef; stroke-width:2; fill:none; stroke-linejoin:round}
-    .fine {stroke:#5697ac; stroke-width:1.4; fill:none}
-    @media (prefers-reduced-motion:no-preference) {
-      #hidwave {animation: pulse 3.2s ease-in-out infinite}
-      #mcplink {animation: glide 3.4s linear infinite}
-      #kstack {animation: scan 5.2s steps(3,end) infinite}
-    }
-    @keyframes pulse {0%,100%{opacity:.4} 50%{opacity:1}}
-    @keyframes glide {0%{transform:translateX(-46px);opacity:0} 15%,85%{opacity:1} 100%{transform:translateX(46px);opacity:0}}
-    @keyframes scan {0%,100%{transform:translateY(0px)} 33%{transform:translateY(34px)} 66%{transform:translateY(68px)}}
-  </style>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+  <title id="title">swiftxzs · Native Windows tools, structural engineering MCP servers, and Android kernels</title>
+  <desc id="desc">Asymmetric precision systems workbench illustrating native Rust Windows and USB HID tools, CSI structural engineering MCP workflows, and Linux 4.19 Android kernel porting.</desc>
   <defs>
-    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M0 24V0H24" stroke="#214157" fill="none"/>
+    <radialGradient id="benchGlow" cx="68%" cy="42%" r="58%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.11"/>
+      <stop offset="55%" stop-color="#f59e0b" stop-opacity="0.035"/>
+      <stop offset="100%" stop-color="#091018" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="benchGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#132232" stroke-width="0.85"/>
     </pattern>
+    <clipPath id="mcpBusClip">
+      <rect x="752" y="102" width="144" height="28"/>
+    </clipPath>
+    <clipPath id="waveBoxClip">
+      <rect x="444" y="132" width="212" height="72" rx="8"/>
+    </clipPath>
   </defs>
 
-  <rect y="62" width="1200" height="392" rx="18" fill="#091c2c"/>
-  <rect y="96" width="1200" height="265" fill="url(#grid)"/>
-  <path stroke="#335469" d="M0 361H1200M400 90V426M800 90V426"/>
+  <style>
+    text {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+      fill: #f1f5f9;
+    }
+    .mono {
+      font-family: "Cascadia Mono", "JetBrains Mono", Consolas, ui-monospace, monospace;
+      font-variant-numeric: tabular-nums;
+    }
+    .hero { font-size: 31px; font-weight: 700; letter-spacing: -0.03em; fill: #f8fafc; }
+    .lead { font-size: 14px; fill: #94a3b8; }
+    .cardTitle { font-size: 16.5px; font-weight: 600; letter-spacing: -0.015em; fill: #f1f5f9; }
+    .dim { font-size: 11.5px; fill: #8fa6bc; }
 
-  <g class="mono" style="letter-spacing:2px">
-    <text x="28" y="99" style="fill:#ffbf62">01 / WINDOWS &amp; HID</text>
-    <text x="428" y="99" style="fill:#ffbf62">02 / STRUCTURAL AI</text>
-    <text x="828" y="99" style="fill:#ffbf62">03 / ANDROID KERNEL</text>
-  </g>
+    @media (prefers-reduced-motion: no-preference) {
+      #hidTrace {
+        animation: traceGlide 4.8s linear infinite;
+      }
+      #mcpToken {
+        animation: tokenTravel 3.6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+      }
+      #kernelFocus {
+        animation: stackGlide 6.6s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+      }
+      #reticle {
+        transform-origin: 550px 264px;
+        animation: reticleTurn 6s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+      }
+    }
 
-  <!-- Panel 1: Native Rust Windows & USB HID -->
-  <g transform="translate(58 148)">
-    <rect x="0" y="10" width="284" height="168" rx="12" fill="#0e273b" stroke="#86dfef" stroke-width="2"/>
-    <path class="fine" d="M0 38H284M0 148H284"/>
-    <circle cx="18" cy="24" r="3.5" fill="#ffbf62"/><circle cx="32" cy="24" r="3.5" fill="#86dfef"/><circle cx="46" cy="24" r="3.5" fill="#5697ac"/>
-    <!-- Left panel: tiny keyboard/mouse schematic -->
-    <rect x="18" y="54" width="116" height="78" rx="8" fill="#13334c" stroke="#5697ac" stroke-width="1.5"/>
-    <path id="hidwave" d="M30 98L48 98L58 76L72 114L86 84L96 98L120 98" fill="none" stroke="#ffbf62" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-    <!-- Right panel: lightweight shell cards -->
-    <rect x="150" y="54" width="116" height="34" rx="6" fill="#13334c" stroke="#86dfef" stroke-width="1.5"/>
-    <text x="162" y="76" class="small">RotMaxxing</text>
-    <rect x="150" y="98" width="54" height="34" rx="6" fill="#13334c" stroke="#ffbf62" stroke-width="1.5"/>
-    <text x="177" y="120" text-anchor="middle" class="small" style="fill:#ffbf62">HID</text>
-    <rect x="212" y="98" width="54" height="34" rx="6" fill="#13334c" stroke="#86dfef" stroke-width="1.5"/>
-    <text x="239" y="120" text-anchor="middle" class="small">GDI</text>
-    <text x="142" y="168" text-anchor="middle" class="small">Zero Electron · Pure Rust</text>
-  </g>
+    @keyframes traceGlide {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-106px); }
+    }
+    @keyframes tokenTravel {
+      0% { transform: translateX(-28px); opacity: 0; }
+      14% { opacity: 1; }
+      82% { transform: translateX(124px); opacity: 1; }
+      94%, 100% { transform: translateX(138px); opacity: 0; }
+    }
+    @keyframes stackGlide {
+      0%, 22% { transform: translateY(0px); }
+      33%, 55% { transform: translateY(38px); }
+      66%, 88% { transform: translateY(76px); }
+      100% { transform: translateY(0px); }
+    }
+    @keyframes reticleTurn {
+      0%, 100% { transform: rotate(-10deg); }
+      50% { transform: rotate(10deg); }
+    }
+  </style>
 
-  <!-- Panel 2: Structural MCP (Bridge / Frame + Agent Link) -->
-  <g transform="translate(440 148)">
-    <!-- Mini truss bridge -->
-    <path class="structure" d="M16 144H304M46 144L104 74L160 144L216 74L274 144"/>
-    <path class="fine" d="M46 144V176M160 144V176M274 144V176M104 74H216M104 74V144M216 74V144"/>
-    <!-- Joint circles -->
-    <g fill="#091c2c" stroke="#ffbf62" stroke-width="2.2">
-      <circle cx="104" cy="74" r="5"/><circle cx="216" cy="74" r="5"/>
-      <circle cx="46" cy="144" r="5"/><circle cx="160" cy="144" r="5"/><circle cx="274" cy="144" r="5"/>
+  <!-- Canvas -->
+  <rect width="1200" height="400" rx="18" fill="#091018"/>
+  <rect width="1200" height="400" rx="18" fill="url(#benchGrid)"/>
+  <rect width="1200" height="400" rx="18" fill="url(#benchGlow)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="398.5" rx="17.25" fill="none" stroke="#1e3145" stroke-width="1.5"/>
+
+  <!-- Left Editorial Identity Column -->
+  <g transform="translate(46, 74)">
+    <text x="0" y="0" class="hero">Native systems.</text>
+    <text x="0" y="38" class="hero" style="fill:#7dd3fc">Direct hardware.</text>
+    <text x="0" y="76" class="hero" style="fill:#f59e0b">Zero bloat.</text>
+
+    <text x="0" y="116" class="lead">Pure-Rust Windows tools &amp; USB HID drivers,</text>
+    <text x="0" y="138" class="lead">C# structural engineering MCP servers, and</text>
+    <text x="0" y="160" class="lead">Linux 4.19 Android kernel ports.</text>
+
+    <!-- Crisp stack pills -->
+    <g transform="translate(0, 194)">
+      <rect x="0" y="0" width="152" height="30" rx="7" fill="#101c2a" stroke="#243a52"/>
+      <circle cx="14" cy="15" r="3.5" fill="#ee6352"/>
+      <text x="26" y="19" class="mono dim" style="fill:#e2e8f0">Rust · Win32 HID</text>
+
+      <rect x="162" y="0" width="156" height="30" rx="7" fill="#101c2a" stroke="#243a52"/>
+      <circle cx="176" cy="15" r="3.5" fill="#7dd3fc"/>
+      <text x="188" y="19" class="mono dim" style="fill:#e2e8f0">C# · .NET 10 MCP</text>
+
+      <rect x="0" y="40" width="176" height="30" rx="7" fill="#101c2a" stroke="#243a52"/>
+      <circle cx="14" cy="55" r="3.5" fill="#f59e0b"/>
+      <text x="26" y="59" class="mono dim" style="fill:#e2e8f0">Linux 4.19 · MSM8937</text>
     </g>
-    <!-- Animated MCP query token above deck -->
-    <path class="fine" d="M96 36H224"/>
-    <g id="mcplink">
-      <rect x="148" y="27" width="24" height="18" rx="4" fill="#ffbf62"/>
-    </g>
-    <text x="16" y="40" class="small">MCP</text>
-    <text x="304" y="40" text-anchor="end" class="small" style="fill:#ffbf62">CSI OAPI</text>
   </g>
 
-  <!-- Panel 3: Android & Linux 4.19 Kernel Stack -->
-  <g transform="translate(866 140)">
-    <!-- Phone silhouette -->
-    <rect x="52" y="6" width="164" height="196" rx="18" fill="#0e273b" stroke="#86dfef" stroke-width="2.2"/>
-    <rect x="116" y="16" width="36" height="4" rx="2" fill="#5697ac"/>
-    <!-- 3 software stack layers inside device -->
-    <rect x="68" y="38" width="132" height="28" rx="6" fill="#13334c" stroke="#5697ac" stroke-width="1.4"/>
-    <text x="134" y="57" text-anchor="middle" class="small">LineageOS 18.1</text>
-    <rect x="68" y="72" width="132" height="28" rx="6" fill="#13334c" stroke="#5697ac" stroke-width="1.4"/>
-    <text x="134" y="91" text-anchor="middle" class="small">Linux 4.19</text>
-    <rect x="68" y="106" width="132" height="28" rx="6" fill="#13334c" stroke="#5697ac" stroke-width="1.4"/>
-    <text x="134" y="125" text-anchor="middle" class="small">MSM8937 / DT</text>
-    <!-- Animated active layer highlight -->
-    <g id="kstack">
-      <rect x="68" y="38" width="132" height="28" rx="6" fill="#ffbf62" fill-opacity=".22" stroke="#ffbf62" stroke-width="2"/>
+  <!-- Vertical separator -->
+  <line x1="402" y1="36" x2="402" y2="364" stroke="#1b2d40" stroke-width="1.2"/>
+
+  <!-- Right Systems Workbench (3 domain instruments) -->
+
+  <!-- Instrument 1: Native Windows & USB HID -->
+  <rect x="428" y="34" width="244" height="332" rx="14" fill="#0d1722" stroke="#1f344a" stroke-width="1.25"/>
+  <text x="448" y="66" class="cardTitle">Windows &amp; HID</text>
+  <text x="448" y="86" class="mono dim">Scorch · MADlad · RotMaxxing</text>
+
+  <!-- Live Hall/HID waveform box -->
+  <rect x="444" y="110" width="212" height="94" rx="9" fill="#09111a" stroke="#1c3044"/>
+  <line x1="452" y1="164" x2="648" y2="164" stroke="#f59e0b" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="4 4"/>
+  <g clip-path="url(#waveBoxClip)">
+    <g id="hidTrace">
+      <path d="M 444 180 L 466 180 L 478 144 L 494 188 L 508 152 L 520 180 L 550 180 L 572 180 L 584 144 L 600 188 L 614 152 L 626 180 L 656 180 L 678 180 L 690 144 L 706 188 L 720 152 L 732 180 L 762 180"
+            fill="none" stroke="#f59e0b" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
-    <text x="134" y="168" text-anchor="middle" class="small" style="fill:#ffbf62">ASUS X00I</text>
-    <circle cx="134" cy="188" r="5" fill="none" stroke="#5697ac" stroke-width="1.5"/>
+  </g>
+  <text x="454" y="128" class="mono" style="font-size:10px;fill:#7dd3fc">0.01 mm RT · 8K Hz</text>
+
+  <!-- Precision sensor dial -->
+  <g id="reticle">
+    <circle cx="550" cy="264" r="36" fill="#0b141e" stroke="#243c54" stroke-width="1.5"/>
+    <path d="M 532 233 A 36 36 0 0 1 568 233" fill="none" stroke="#ee6352" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="550" y1="224" x2="550" y2="304" stroke="#7dd3fc" stroke-opacity="0.5" stroke-width="1.2" stroke-dasharray="3 3"/>
+    <circle cx="550" cy="264" r="7" fill="none" stroke="#ee6352" stroke-width="1.6"/>
+    <circle cx="550" cy="264" r="2.5" fill="#ee6352"/>
+  </g>
+  <text x="550" y="344" text-anchor="middle" class="mono dim">egui · GDI · Direct HID</text>
+
+  <!-- Instrument 2: Structural Engineering MCP -->
+  <rect x="692" y="34" width="244" height="332" rx="14" fill="#0d1722" stroke="#1f344a" stroke-width="1.25"/>
+  <text x="712" y="66" class="cardTitle">Structural AI</text>
+  <text x="712" y="86" class="mono dim">csix · ETABS · SAP · Bridge</text>
+
+  <!-- MCP -> CSI OAPI Link -->
+  <text x="712" y="120" class="mono" style="font-size:10.5px;fill:#7dd3fc">MCP</text>
+  <line x1="744" y1="116" x2="884" y2="116" stroke="#243c54" stroke-width="1.6"/>
+  <g clip-path="url(#mcpBusClip)">
+    <g id="mcpToken">
+      <rect x="752" y="109" width="26" height="14" rx="4" fill="#f59e0b"/>
+    </g>
+  </g>
+  <text x="920" y="120" text-anchor="end" class="mono" style="font-size:10.5px;fill:#f59e0b">OAPI</text>
+
+  <!-- Truss Bridge Schematic -->
+  <g transform="translate(712, 152)">
+    <path d="M 0 100 H 204 M 22 100 L 62 46 L 102 100 L 142 46 L 182 100" fill="none" stroke="#7dd3fc" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M 22 100 V 130 M 102 100 V 130 M 182 100 V 130 M 62 46 H 142 M 62 46 V 100 M 142 46 V 100" fill="none" stroke="#315875" stroke-width="1.3"/>
+    <g fill="#091018" stroke="#f59e0b" stroke-width="2">
+      <circle cx="62" cy="46" r="4.2"/><circle cx="142" cy="46" r="4.2"/>
+      <circle cx="22" cy="100" r="4.2"/><circle cx="102" cy="100" r="4.2"/><circle cx="182" cy="100" r="4.2"/>
+    </g>
+    <path d="M 22 104 Q 102 126 182 104" fill="none" stroke="#f59e0b" stroke-opacity="0.7" stroke-width="1.5" stroke-dasharray="4 3"/>
+  </g>
+  <text x="814" y="344" text-anchor="middle" class="mono dim">127 tools · 6-DOF · Reports</text>
+
+  <!-- Instrument 3: Android Kernel Port -->
+  <rect x="956" y="34" width="216" height="332" rx="14" fill="#0d1722" stroke="#1f344a" stroke-width="1.25"/>
+  <text x="976" y="66" class="cardTitle">Android Kernel</text>
+  <text x="976" y="86" class="mono dim">ASUS X00I · MSM8937</text>
+
+  <!-- Clean Device Silhouette -->
+  <rect x="988" y="108" width="152" height="206" rx="18" fill="#09111a" stroke="#345673" stroke-width="1.8"/>
+  <rect x="1046" y="118" width="36" height="3.5" rx="1.75" fill="#2c4963"/>
+
+  <!-- 3 Stack Layers -->
+  <rect x="1002" y="138" width="124" height="30" rx="6" fill="#101d2b" stroke="#254059"/>
+  <text x="1064" y="157" text-anchor="middle" class="mono dim" style="fill:#e2e8f0">LineageOS 18.1</text>
+
+  <rect x="1002" y="176" width="124" height="30" rx="6" fill="#101d2b" stroke="#254059"/>
+  <text x="1064" y="195" text-anchor="middle" class="mono dim" style="fill:#e2e8f0">Linux 4.19.325</text>
+
+  <rect x="1002" y="214" width="124" height="30" rx="6" fill="#101d2b" stroke="#254059"/>
+  <text x="1064" y="233" text-anchor="middle" class="mono dim" style="fill:#e2e8f0">MSM8937 / DT</text>
+
+  <!-- Smoothly gliding focus frame (exponential ease-out, never steps()) -->
+  <g id="kernelFocus">
+    <rect x="1002" y="138" width="124" height="30" rx="6" fill="#f59e0b" fill-opacity="0.16" stroke="#f59e0b" stroke-width="1.8"/>
   </g>
 
-  <g text-anchor="middle">
-    <text x="200" y="401" class="product">Native Windows</text><text x="200" y="430" class="mono">Rust · egui · Win32 HID</text>
-    <text x="600" y="401" class="product">Structural MCP</text><text x="600" y="430" class="mono">C# · .NET 10 · CSI OAPI</text>
-    <text x="1000" y="401" class="product">Android &amp; Kernel</text><text x="1000" y="430" class="mono">LineageOS · Linux 4.19</text>
-  </g>
+  <text x="1064" y="274" text-anchor="middle" class="mono" style="font-size:11px;fill:#7dd3fc">ThinLTO · Mi-Thorium</text>
+  <circle cx="1064" cy="296" r="5" fill="none" stroke="#2c4963" stroke-width="1.4"/>
+  <text x="1064" y="344" text-anchor="middle" class="mono dim">Keep old phones useful</text>
 </svg>
