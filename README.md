@@ -24,7 +24,7 @@
 <table>
   <tr>
     <td colspan="2" valign="top">
-      <a href="https://github.com/swiftxzs/valkyr"><img src="https://raw.githubusercontent.com/swiftxzs/valkyr/main/docs/images/valkyr-showcase.svg?v=3" alt="Valkyr — Pure-Rust Windows Android Emulator"></a>
+      <a href="https://github.com/swiftxzs/valkyr"><img src="https://raw.githubusercontent.com/swiftxzs/valkyr/main/docs/images/valkyr-demo.gif" alt="Valkyr — Pure-Rust Windows Android Emulator"></a>
       <h3><a href="https://github.com/swiftxzs/valkyr">Valkyr</a></h3>
       Pure-Rust Windows Android emulator (~2.4 MB MSI, built-in auto-updater, zero ads, zero telemetry) powered by <strong>Google's official Android Emulator</strong> (WHPX + <strong>RTX Vulkan 1.4</strong> up to <strong>240 FPS</strong>) — featuring <strong>Android 11–16</strong> (Google Play + ARM64), <strong>1-Click Magisk Root / Unroot</strong>, stall-proof resumable downloads, live Portrait/Landscape rotation, <strong>Phone Model Spoofer</strong>, 1-click Gaming Debloat, Multi-Instance, External Hardware Keyboard connector, and interactive keymapping (FPS Cursor-Lock, MOBA skill-shots, Runner swipes).
       <br/><br/><code>Rust · egui · WHPX · Vulkan</code> &nbsp;·&nbsp; <a href="https://github.com/swiftxzs/valkyr/releases/latest"><strong>Download MSI</strong></a>
