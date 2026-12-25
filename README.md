@@ -32,13 +32,13 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/swiftxzs/etabs-sap2000-csibridge-mcp"><img src="https://raw.githubusercontent.com/swiftxzs/etabs-sap2000-csibridge-mcp/main/docs/images/csix-showcase.svg?v=2" alt="csix — ETABS, SAP2000, and CSiBridge MCP server"></a>
+      <a href="https://github.com/swiftxzs/etabs-sap2000-csibridge-mcp"><img src="https://raw.githubusercontent.com/swiftxzs/etabs-sap2000-csibridge-mcp/main/docs/images/csix-demo.gif" alt="csix — ETABS, SAP2000, and CSiBridge MCP server"></a>
       <h3><a href="https://github.com/swiftxzs/etabs-sap2000-csibridge-mcp">csix</a></h3>
       Local MCP server &amp; CLI connecting Claude Code, Codex, and AI agents directly to <strong>ETABS</strong>, <strong>SAP2000</strong>, and <strong>CSiBridge</strong> via CSI OAPI.
       <br/><br/><code>C# · .NET 10</code> &nbsp;·&nbsp; <a href="https://github.com/swiftxzs/etabs-sap2000-csibridge-mcp/releases/latest"><strong>Download</strong></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/swiftxzs/rotmaxxing"><img src="https://raw.githubusercontent.com/swiftxzs/rotmaxxing/main/docs/images/rotmaxxing-showcase.svg?v=2" alt="RotMaxxing — TikTok and Instagram Windows desktop app"></a>
+      <a href="https://github.com/swiftxzs/rotmaxxing"><img src="https://raw.githubusercontent.com/swiftxzs/rotmaxxing/main/docs/images/rotmaxxing-demo.gif" alt="RotMaxxing — TikTok and Instagram Windows desktop app"></a>
       <h3><a href="https://github.com/swiftxzs/rotmaxxing">RotMaxxing</a></h3>
       TikTok and Instagram in one ultra-light pure-Rust Windows app (~2 MB) with upgraded PiP, ad blocking, downloads, DMs-only mode, and screen-time limits.
       <br/><br/><code>Rust · egui · TS</code> &nbsp;·&nbsp; <a href="https://github.com/swiftxzs/rotmaxxing/releases/latest"><strong>Download</strong></a>
@@ -46,13 +46,13 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/swiftxzs/scorch"><img src="https://raw.githubusercontent.com/swiftxzs/scorch/main/docs/images/scorch-showcase.svg?v=2" alt="Scorch — IGNIX F7 Extreme mouse configurator"></a>
+      <a href="https://github.com/swiftxzs/scorch"><img src="https://raw.githubusercontent.com/swiftxzs/scorch/main/docs/images/scorch-demo.gif" alt="Scorch — IGNIX F7 Extreme mouse configurator"></a>
       <h3><a href="https://github.com/swiftxzs/scorch">Scorch</a></h3>
       Unofficial pure-Rust Windows settings app for the <strong>IGNIX F7 Extreme</strong> wireless mouse over direct Win32 USB HID — no daemon and no telemetry.
       <br/><br/><code>Rust · Win32 HID</code> &nbsp;·&nbsp; <a href="https://github.com/swiftxzs/scorch/releases/latest"><strong>Download</strong></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/swiftxzs/MADlad"><img src="https://raw.githubusercontent.com/swiftxzs/MADlad/main/assets/madlad-showcase.svg?v=2" alt="MADlad — Madlions Hall-effect keyboard configurator"></a>
+      <a href="https://github.com/swiftxzs/MADlad"><img src="https://raw.githubusercontent.com/swiftxzs/MADlad/main/assets/madlad-demo.gif" alt="MADlad — Madlions Hall-effect keyboard configurator"></a>
       <h3><a href="https://github.com/swiftxzs/MADlad">MADlad</a></h3>
       Native Rust + <code>egui</code> configurator for <strong>Madlions Hall-effect</strong> magnetic keyboards with 0.01 mm Rapid Trigger, SOCD, macros, and volatile RAM auto-switching.
       <br/><br/><code>Rust · egui · HID</code> &nbsp;·&nbsp; <a href="https://github.com/swiftxzs/MADlad/releases/latest"><strong>Download</strong></a>
