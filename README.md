@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm swift</h1>
 
 <p align="center">
-  <strong>Small, I Love C# and Rust
+  <strong>I Love C# and Rust
 </p>
 
 <p align="center">
