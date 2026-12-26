@@ -5,8 +5,8 @@ I build native Windows apps and engineering tools in **Rust** and **C#**.
 <table>
   <tr>
     <td colspan="2" valign="top">
-      <a href="https://github.com/swiftxzs/valkyr"><img src="https://raw.githubusercontent.com/swiftxzs/valkyr/main/docs/images/valkyr-demo.gif" alt="Valkyr — Pure-Rust Windows Android Emulator"></a>
-      <p><strong><a href="https://github.com/swiftxzs/valkyr">Valkyr</a></strong> — Pure-Rust Windows Android emulator (Android 11–16, Play Store + ARM64, WHPX + Hardware Vulkan up to 240 FPS, Magisk root, auto-updater).<br/>
+      <a href="https://github.com/swiftxzs/valkyr"><img src="https://raw.githubusercontent.com/swiftxzs/valkyr/main/docs/images/valkyr-demo.gif" alt="Valkyr — Native Windows Android Emulator Frontend"></a>
+      <p><strong><a href="https://github.com/swiftxzs/valkyr">Valkyr</a></strong> — Native Windows Android emulator frontend in Rust driving Google's WHPX/Vulkan engine (multi-instance Android 11–16, Play Store or Clean ROM + ARM64, up to 4K/240 FPS, 1-click Magisk root, auto-updater).<br/>
       <code>Rust · egui · WHPX · Vulkan</code> · <a href="https://github.com/swiftxzs/valkyr/releases/latest">Releases</a></p>
     </td>
   </tr>
